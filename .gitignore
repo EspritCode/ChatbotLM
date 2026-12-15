@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets / local configuration
+.env
+.streamlit/secrets.toml
+
+# Test & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local agent skills
+.agents/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
